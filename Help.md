@@ -15,3 +15,9 @@ Since I also link the VirusTotal scan of the release with each release, you can 
 
 #### So how can I run the file when this message comes?
 * Click on "More information", then you will see the option "Run anyway".<br>Click this and the program should run normally.
+
+#### Problems and missing Features
+If you encounter a problem while using IAC,
+<br>I would be very grateful if you could create an [issue](https://github.com/JueK3y/Instagram-automated-commenting/issues) for it.
+<br>This way I can keep track of all the issues that need to be fixed.
+<br> If you want, you can also look into the already existing [Issues](https://github.com/JueK3y/Instagram-automated-commenting/issues).
