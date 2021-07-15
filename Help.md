@@ -1,7 +1,7 @@
 ### Help | False detection of some anti-virus programs
 
 #### Background information:<br>
-* It may happen that certain anti-virus programs raise an alarm when running IAC. However, there is no Trojan / malware in the program. The "raw" Python script (which is not packaged as an .exe) also does not throw up false positives (as shown [here by the VirusTotal Scan of release v1.1.0](https://www.virustotal.com/gui/file/fe0ad0e807be270dbf37d788773b843ccbc61d23ecf50e45aa78d84625ec5484/detection)). So why does my anti-virus program perhaps hit then? This is most likely due to the way the .py file is converted into an executable file. I will try different methods for converting a .py file to an .exe in the future. Maybe I will find one that works with hardly any program.
+* It may happen that certain anti-virus programs raise an alarm when running IAC. However, there is no Trojan / malware in the program. The "raw" Python script (which is not packaged as an .exe) also does not throw up false positives (as shown [here by the VirusTotal Scan of release v1.4.3](https://www.virustotal.com/gui/file/189e5b191d99c6284e88350660ac60b366ab70cda0ffa39b9b6846d419e88cbf/detection)). So why does my anti-virus program perhaps hit then? This is most likely due to the way the .py file is converted into an executable file. I will try different methods for converting a .py file to an .exe in the future. Maybe I will find one that works with hardly any program.
 
 #### My anti-virus program has detected a virus in the IAC file:
 * What to do when this happens? Make sure you have downloaded [the official version from GitHub](https://github.com/JueK3y/Instagram-automated-commenting/releases).
